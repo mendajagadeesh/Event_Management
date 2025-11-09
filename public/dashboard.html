@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        <h2>ONLINE EVENT BOOKING AND MANAGEMENT SYSTEM</h2>
+        <input type="text" placeholder=" Search" id="inp" disabled style="opacity: 0.5;">
+    </div>
+
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html" class="active-link">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="dashboard-container">
+        <div class="new-event">
+            <button id="add-event-btn">+ Add New Event</button>
+            <form id="event-form" style="display:none;" enctype="multipart/form-data"> 
+                <h3>Create New Event (Requires Admin Approval)</h3><br>
+                
+                <h3>Event Title:</h3>
+                <input type="text" id="title" name="title" placeholder="Event Title" required><br>
+                
+                <h3>Event Description:</h3>
+                <textarea id="description" name="description" placeholder="Describe your event..."></textarea><br>
+                
+                <h3> Date:</h3>
+                <input type="date" id="date" name="date" required><br>
+                
+                <h3> Location:</h3>
+                <input type="text" id="location" name="location" placeholder="Event Location" required><br>
+                
+                <h3> Total Seats:</h3>
+                <input type="number" id="seats" name="seats" placeholder="Total Seats Available" required min="1"><br>
+                
+                <h3> Standard Ticket Price ($):</h3>
+                <input type="number" id="price" name="price" placeholder="0.00" step="0.01" min="0" value="0"><br>
+                
+                <h3> Event Image:</h3>
+                <input type="file" id="image" name="image" accept="image/*" required>
+                <small style="color: #666;">Supported formats: JPG, PNG, GIF (Max: 5MB)</small><br><br>
+                
+                <div id="image-preview" style="margin: 10px 0; display: none;">
+                    <img id="preview-img" src="#" alt="Image Preview" style="max-width: 200px; max-height: 150px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                
+                <button type="submit">Create Event</button><br>
+            </form>
+        </div>
+
+        <h2>Recent Bookings</h2>
+        <div id="recent-bookings">
+        </div>
+
+        <h2>My Created Events</h2>
+        <div class="upcoming-events">
+            <table id="coming-events">
+                <thead>
+                    <tr><td colspan="3">Your Events (Status shown in parentheses)</td></tr>
+                </thead>
+                <tr id="events-row">
+                    <td>Loading events...</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/auth_check.js"></script>
+    <script src="js/admin_nav.js"></script>    
+</body>
+</html>

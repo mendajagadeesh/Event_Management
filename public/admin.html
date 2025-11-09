@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="a">
+        <h2>ADMIN PANEL</h2>
+        <input type="text" placeholder=" Search" id="inp" disabled style="opacity: 0.5;">
+    </div>
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="dashboard-container">
+        <h2>Manage Users (View & Role)</h2>
+        <div id="users-list">Loading user data...</div>
+
+        <h2>Manage Events (Approve/Reject)</h2>
+        <div id="events-list">Loading event data...</div>
+
+        <h2>View Bookings</h2>
+        <div id="bookings-list">Loading booking data...</div>
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script src="js/auth_check.js"></script> </body>
+        <script src="js/admin_nav.js"></script> 
+
+</html>

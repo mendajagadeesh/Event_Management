@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        
+        <h2>ONLINE EVENT AND BOOKING MANAGEMENT SYSTEM</h2>
+    </div>
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="venue.html">Event</a>
+            <a href="booking.html">Booking</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html" class="active-link">Login</a>
+        </nav>
+    </div>
+
+    <div class="form-container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <h3>Login Role:</h3>
+            <select id="loginRole" name="loginRole" required>
+                <option value="" disabled selected>Select your role type</option>
+                <option value="user">User (Registered)</option>
+                <option value="organizer">Organizer</option>
+                <option value="admin">Admin</option>
+            </select><br><br>
+
+            <h3>Email:</h3>
+            <input type="email" id="email" name="email" placeholder="Enter Email" required /><br><br>
+
+            <h3>Password:</h3>
+            <input type="password" id="password" name="password" placeholder="Enter Password" required /><br><br>
+
+            <button type="submit">Login</button>
+        </form><br>
+
+    <button class="guest-btn" id="guestBtn">Continue as Guest</button>
+
+        <div class="link">
+            <p>Don't have an account? <a href="registration.html">Register Here</a></p>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+    <script src="js/auth_check.js"></script> 
+    <script src="js/admin_nav.js"></script>
+</body>
+</html>

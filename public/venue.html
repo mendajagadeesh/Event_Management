@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        <h2>ONLINE EVENT BOOKING AND MANAGEMENT SYSTEM</h2>
+        <div class="search-wrapper">
+            <input type="text" placeholder="Search events..." id="inp">
+            <button type="button" id="search-btn"> Search</button>
+        </div>
+    </div>
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html" class="active-link">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="event-filter">
+            <h2>Filters</h2>
+            
+            <div class="filter-section">
+                <h3>Categories</h3>
+                <button data-category="concerts">Concerts</button>
+                <button data-category="sports">Sports</button>
+                <button data-category="workshops">Workshops</button>
+                <button data-category="conferences">Conferences</button>
+                <button data-category="performances">Performances</button>
+                <button data-category="exhibitions">Exhibitions</button>
+                <button data-category="all" class="active">Show All</button>
+            </div>
+
+            <div class="filter-section">
+                <h3>Price</h3>
+                <button data-category="free">Free</button>
+                <button data-category="low">Low to High</button>
+                <button data-category="high">High to Low</button>
+                <button data-category="discounted">Discounted</button>
+            </div>
+        </div>
+        <div class="hello">
+            <h2>All Approved Events</h2>
+            <div id="events-list" class="dynamic-event-grid"> 
+                <p>Loading events...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/venue.js"></script>
+    <script src="js/admin_nav.js"></script> 
+    <script src="js/auth_check.js"></script>
+</body>
+</html>

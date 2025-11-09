@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        
+        <h2>ONLINE EVENT BOOKING AND MANAGEMENT SYSTEM</h2>
+        <div class="search-wrapper">
+            <input type="text" placeholder="Search events..." id="inp" aria-label="Search events">
+            <button id="searchBtn">Search</button>
+        </div>
+    </div>
+
+    <div class="b">
+        <nav role="navigation">
+            <a href="home.html" class="active-link">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="slideshow-container" aria-roledescription="carousel" aria-label="Featured events slideshow">
+      <div class="mySlides fade">
+        <div class="numbertext">1 / 4</div>
+        <img src="images/event10.png" alt="Art Exhibition">
+        <div class="text">Experience the Magic of Modern Art</div>
+      </div>
+
+      <div class="mySlides fade">
+        <div class="numbertext">2 / 4</div>
+        <img src="images/event11.png" alt="Career Connect Expo">
+        <div class="text">Shape Your Future at Career Connections</div>
+      </div>
+
+      <div class="mySlides fade">
+        <div class="numbertext">3 / 4</div>
+        <img src="images/event12.png" alt="Open Mic Night">
+        <div class="text">Unleash Your Talent at Open Mic Night</div>
+      </div>
+
+      <div class="mySlides fade">
+        <div class="numbertext">4 / 4</div>
+        <img src="images/event13.png" alt="Football Championship">
+        <div class="text">Experience the Thrill of Championship</div>
+      </div>
+
+      <button class="prev" aria-label="Previous slide" onclick="plusSlides(-1)">&#10094;</button>
+      <button class="next" aria-label="Next slide" onclick="plusSlides(1)">&#10095;</button>
+    </div>
+
+    <div class="dashboard-container">
+        <h2>Upcoming  Events</h2>
+        <div id="events-list">
+            <p>Loading events...</p>
+        </div>
+    </div>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <p>Your premier destination for event management and booking services.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="venue.html">Events</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <span>Email: jagadeeshmenda2005@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>Phone:+91 77xxxxxx75</span>
+                </div>
+                <div class="contact-item">
+                    <span>Address: JNTU</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f">ⓕ</i></a>
+                <a href="#"><i class="fab fa-twitter">✖️</i></a>
+                <a href="https://github.com/mendajagadeesh"><i class="fab fa-github"><img src="https://pngimg.com/uploads/github/github_PNG80.png" alt="GitHub Icon" width="30" height="30"></i></a>
+                <a href="https://www.linkedin.com/in/jagadeesh-menda-5233152b5"><i class="fab fa-linkedin-in">🔗</i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Your Event Management. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    <script src="js/home.js"></script>
+    <script src="js/auth_check.js"></script>
+    <script src="js/admin_nav.js"></script>
+</body>
+</html>

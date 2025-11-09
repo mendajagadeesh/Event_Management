@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        <h2>ONLINE EVENT BOOKING AND MANAGEMENT SYSTEM</h2>
+    </div>
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html" class="active-link">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="events">
+        
+        <div class="details">
+            <table id="event_details">
+                <tr><th>EVENTS AND DETAILS</th></tr>
+                <tr><td>Event Name: <span id="event-name">TechQuest Summit</span></td></tr>
+                <tr><td> Date & Time: <input type="date" id="event-date"></td></tr>
+                <tr>
+                    <td>
+                        <label for="location">LOCATION:</label>
+                        <select id="location">
+                            <option value="hyderabad">Hyderabad</option>
+                            <option value="manthani">Manthani</option>
+                            <option value="jagityal">Jagityal</option>
+                            <option value="karimnagar">Karimnagar</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr><td>Available Tickets: <strong><span id="available-seats">-</span></strong></td></tr>
+                <tr><td> Event Description:</td></tr>
+                <tr><td><p id="event-description" style="color:var(--text-secondary);margin-top:6px;">Loading description...</p></td></tr>
+            </table>
+        </div>
+
+        
+<div class="tickets">
+            <table id="tickets-table">
+                <tr><th>TICKETS AND REGISTRATION</th></tr>
+                <tr><td>Organizer: <span id="organizer">Event Corp</span></td></tr>
+                <tr><td>Select your pass:</td></tr>
+                <tr>
+                    <td>
+                        <span id="standard-pass-label">Standard Pass ($50.00):</span> 
+                        <input type="number" id="standard-pass" value="0" min="0">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span id="vip-pass-label">VIP Pass ($100.00):</span> 
+                        <input type="number" id="vip-pass" value="0" min="0">
+                    </td>
+                </tr>
+                <tr><td>Quantity: <span id="total-quantity">0</span></td></tr>
+                <tr>
+                    <td>
+                        Sub total: $<span id="subtotal">0.00</span><br>
+                        <button id="proceed-btn">Proceed to Booking</button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div id="booking-confirmation"></div>
+
+    </div>
+
+
+    <script src="js/booking.js"></script>
+    <script src="js/auth_check.js"></script>
+        <script src="js/admin_nav.js"></script> 
+
+</body>
+</html>

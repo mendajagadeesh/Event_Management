@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="a">
+        <h2>ONLINE EVENT AND BOOKING MANAGEMENT SYSTEM</h2>
+        <input type="text" placeholder=" Search" id="inp" disabled style="opacity: 0.5;">
+    </div>
+
+    <div class="b">
+        <nav>
+            <a href="home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="venue.html">Event</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="booking.html">Booking</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <div class="form-container">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="name" placeholder="Full Name" required /><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Email Address" required /><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone" placeholder="Phone Number" /><br>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Username" /><br>
+
+            <label for="password">Password (min 6 chars):</label>
+            <input type="password" id="password" name="password" placeholder="Password" required /><br>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Password" required /><br>
+
+            <label for="role">Role:</label>
+            <select id="role" name="role">
+                <option value="user">User</option>
+                <option value="organizer">Organizer</option>
+            </select><br>
+
+            <button type="submit">Register</button>
+        </form><br>
+        
+        <button class="guest-btn" onclick="location.href='login.html'">Continue as Guest</button>
+
+        <div class="link">
+            <p>Already have an account? <a href="login.html">Login Here</a></p>
+        </div>
+    </div>
+
+    <script src="js/registration.js"></script>
+    <script src="js/auth_check.js"></script>
+    <script src="js/admin_nav.js"></script>
+</body>
+</html>
